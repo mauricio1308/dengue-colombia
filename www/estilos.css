@@ -1,0 +1,70 @@
+/* Estilos de la app El Dengue en Colombia */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+body, .content-wrapper, .main-sidebar, h1, h2, h3, h4, .main-header .logo {
+  font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif !important; }
+.content-wrapper, .right-side { background: #F4F7FA; }
+.content { padding: 22px 26px; }
+
+/* Encabezado y barra lateral */
+.skin-blue .main-header .logo, .skin-blue .main-header .logo:hover { background: #0B1F33; font-weight: 700; font-size: 17px; letter-spacing: .2px; }
+.skin-blue .main-header .logo .fa, .skin-blue .main-header .logo svg { color: #2DD4BF; }
+.skin-blue .main-header .navbar { background: #0B1F33; }
+.skin-blue .main-header .navbar .sidebar-toggle:hover { background: #12304D; }
+.skin-blue .main-sidebar, .skin-blue .left-side { background: #0E2740; }
+.skin-blue .sidebar-menu > li > a { color: #B6C6D6; border-left: 3px solid transparent; padding: 13px 15px; }
+.skin-blue .sidebar-menu > li.active > a, .skin-blue .sidebar-menu > li > a:hover {
+  background: #12304D; color: #fff; border-left-color: #2DD4BF; }
+.skin-blue .sidebar-menu > li > .treeview-menu { background: #0B1F33; }
+.skin-blue .treeview-menu > li > a { color: #9FB3C8; padding: 9px 5px 9px 22px; }
+.skin-blue .treeview-menu > li.active > a, .skin-blue .treeview-menu > li > a:hover { color: #2DD4BF; }
+.sidebar-nota { color: #7D93AA; font-size: 12px; padding: 4px 18px 0; line-height: 1.5; }
+.main-sidebar hr { border-color: #1C3A57; margin: 12px 15px; }
+
+/* Encabezado de cada sección */
+.encabezado { margin: 0 0 18px; }
+.encabezado h2 { margin: 0; font-size: 24px; font-weight: 700; color: #0B1F33; }
+.encabezado p { margin: 6px 0 0; color: #64748B; font-size: 14px; max-width: 900px; }
+.etiqueta { display: inline-block; background: #CCFBF1; color: #0F766E; font-weight: 600;
+  font-size: 11px; letter-spacing: .6px; text-transform: uppercase; padding: 3px 9px; border-radius: 999px; margin-bottom: 8px; }
+
+/* Tarjetas */
+.box, .nav-tabs-custom { border: none !important; border-radius: 14px; background: #fff;
+  box-shadow: 0 1px 2px rgba(15,23,42,.06), 0 6px 18px rgba(15,23,42,.05); }
+.box.box-solid.box-primary > .box-header, .box-header { background: transparent; color: #0B1F33; border-bottom: 1px solid #EEF2F6; padding: 14px 18px; }
+.box-header .box-title { font-size: 15px; font-weight: 600; }
+.box-header > .fa, .box-header > .fas { color: #0F766E; }
+.box-body { padding: 16px 18px; }
+.box .btn-box-tool { color: #94A3B8; }
+.nav-tabs-custom > .nav-tabs { border-bottom: 1px solid #EEF2F6; }
+.nav-tabs-custom > .nav-tabs > li.header { font-size: 15px; font-weight: 600; color: #0B1F33; padding-left: 18px; }
+.nav-tabs-custom > .nav-tabs > li > a { color: #64748B; font-weight: 500; }
+.nav-tabs-custom > .nav-tabs > li.active { border-top-color: #0F766E; }
+.nav-tabs-custom > .nav-tabs > li.active > a { color: #0F766E; }
+
+/* Controles */
+.form-control, .selectize-input { border-radius: 9px !important; border-color: #DCE3EA !important; box-shadow: none !important; }
+.form-control:focus, .selectize-input.focus { border-color: #2DD4BF !important; }
+label, .control-label { font-weight: 500; color: #334155; font-size: 13px; }
+.btn-primary, .btn-default.accion { background: #0F766E; border: none; color: #fff; border-radius: 9px;
+  padding: 8px 16px; font-weight: 600; }
+.btn-primary:hover, .btn-default.accion:hover { background: #115E59; color: #fff; }
+.btn-file { background: #0F766E; color: #fff; border: none; border-radius: 9px 0 0 9px !important; }
+.progress-bar { background: #0F766E; }
+.irs--shiny .irs-bar, .irs--shiny .irs-single { background: #0F766E; border-color: #0F766E; }
+.irs--shiny .irs-handle { border-color: #0F766E; }
+input[type=checkbox], input[type=radio] { accent-color: #0F766E; }
+.radio label, .checkbox label { font-weight: 400; }
+.pvalor pre { background: #F1F5F9; border: none; border-radius: 9px; color: #0B1F33; white-space: pre-wrap; }
+
+/* Tablas */
+table.dataTable { border-collapse: collapse !important; }
+table.dataTable thead th { color: #64748B; font-weight: 600; font-size: 12px; border-bottom: 1px solid #E2E8F0 !important; }
+table.dataTable tbody td { border-top: 1px solid #F1F5F9 !important; font-variant-numeric: tabular-nums; }
+table.dataTable tbody tr:hover { background: #F8FAFC !important; }
+
+/* Resultado de la decisión óptima */
+.decision { margin-top: 16px; padding: 18px; border-radius: 12px; background: linear-gradient(135deg,#0F766E,#0E7490);
+  color: #fff; min-height: 64px; }
+.decision small { display: block; opacity: .8; font-size: 12px; text-transform: uppercase; letter-spacing: .6px; }
+.decision .shiny-text-output { font-size: 22px; font-weight: 700; }
+.ayuda { color: #94A3B8; font-size: 12px; margin-top: 6px; }
